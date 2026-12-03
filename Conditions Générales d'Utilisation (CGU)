@@ -4,10 +4,11 @@
 
 ## 1. Présentation du service
 
-Horizon Bot est un bot destiné à la plateforme Discord. Il propose différentes fonctionnalités permettant aux administrateurs et aux membres de gérer et d'utiliser les outils disponibles sur leurs serveurs Discord.
+Horizon Bot est un service automatisé destiné à la plateforme Discord. Il propose différentes fonctionnalités permettant aux administrateurs et aux membres d'utiliser des outils de gestion, de modération et d'administration sur leurs serveurs Discord.
 
 **Nom du service :** Horizon Bot  
 **Développeur :** Mr.Jean  
+**Pseudo Discord :** `phantomx05655`  
 **Plateforme :** Discord  
 **Serveur de support :** https://discord.gg/EGqQANN9De
 
@@ -15,20 +16,20 @@ Horizon Bot est un bot destiné à la plateforme Discord. Il propose différente
 
 L'ajout, la configuration ou l'utilisation de Horizon Bot implique la prise de connaissance des présentes Conditions Générales d'Utilisation.
 
-Toute personne utilisant le service est tenue de respecter ces conditions ainsi que les règles applicables sur Discord.
+Tout utilisateur du service est tenu de respecter ces conditions ainsi que les règles et politiques applicables de Discord.
 
-Si un utilisateur n'accepte pas ces conditions, il doit cesser d'utiliser le service.
+En cas de désaccord avec les présentes conditions, l'utilisateur doit cesser d'utiliser Horizon Bot.
 
-## 3. Conditions d'utilisation
+## 3. Conditions générales d'utilisation
 
-L'utilisation de Horizon Bot doit respecter les règles suivantes :
+L'utilisation de Horizon Bot doit respecter les principes suivants :
 
-- Respecter les Conditions d'utilisation de Discord.
-- Respecter les règles de la plateforme Discord.
-- Ne pas détourner les fonctionnalités du bot.
-- Ne pas exploiter volontairement les éventuelles failles du service.
-- Ne pas utiliser le bot dans un but frauduleux, malveillant ou illégal.
-- Respecter les autres utilisateurs.
+- Respecter les Conditions d'utilisation et les règles de Discord.
+- Utiliser les fonctionnalités conformément à leur objectif.
+- Ne pas détourner le fonctionnement du service.
+- Ne pas exploiter volontairement les éventuelles vulnérabilités.
+- Ne pas utiliser le bot à des fins frauduleuses, malveillantes ou illégales.
+- Respecter les autres utilisateurs et leurs droits.
 
 ## 4. Utilisation sur les serveurs Discord
 
@@ -37,80 +38,90 @@ Les administrateurs qui ajoutent Horizon Bot sur leur serveur sont responsables 
 - De la configuration du bot.
 - Des permissions accordées au bot.
 - De l'utilisation de ses fonctionnalités.
-- Du respect des règles applicables sur leur serveur.
+- De la gestion des paramètres propres à leur serveur.
+- Du respect des règles applicables au sein de leur communauté.
 
-Le développeur ne peut pas être tenu responsable des configurations réalisées par les administrateurs.
+Le développeur ne saurait être tenu responsable des décisions de configuration ou de gestion prises par les administrateurs, dans les limites prévues par la réglementation applicable.
 
 ## 5. Disponibilité du service
 
-Horizon Bot est proposé dans la mesure des possibilités techniques disponibles.
+Horizon Bot est fourni dans la limite des possibilités techniques disponibles.
 
-Le service peut connaître :
+Le service peut notamment connaître :
 
 - Des interruptions temporaires.
 - Des opérations de maintenance.
 - Des dysfonctionnements techniques.
 - Des mises à jour.
-- Des indisponibilités liées à Discord ou à d'autres services tiers.
+- Des indisponibilités liées à Discord ou à des prestataires tiers.
 
-Le développeur s'efforce de maintenir le service opérationnel, sans garantir une disponibilité permanente.
+Le développeur s'efforce d'assurer le bon fonctionnement du service, sans garantir une disponibilité permanente ou ininterrompue.
 
-## 6. Modifications et mises à jour
+## 6. Modifications et évolutions
 
-Le développeur se réserve la possibilité de :
+Le développeur se réserve le droit de faire évoluer Horizon Bot, notamment en :
 
-- Ajouter de nouvelles fonctionnalités.
-- Modifier les commandes existantes.
-- Corriger les dysfonctionnements.
-- Supprimer certaines fonctionnalités.
-- Effectuer des mises à jour techniques.
+- Ajoutant de nouvelles fonctionnalités.
+- Modifiant les commandes existantes.
+- Corrigeant les dysfonctionnements.
+- Supprimant ou remplaçant certaines fonctionnalités.
+- Effectuant des mises à jour techniques.
 
-Ces évolutions peuvent intervenir sans préavis lorsque cela est nécessaire.
+Ces modifications peuvent intervenir sans préavis lorsque les circonstances techniques ou de sécurité le justifient.
 
 ## 7. Utilisations interdites
 
-Il est notamment interdit de :
+Il est notamment interdit d'utiliser Horizon Bot pour :
 
-- Utiliser Horizon Bot pour harceler ou menacer des personnes.
-- Exploiter le bot pour diffuser des contenus illégaux.
-- Chercher à perturber volontairement son fonctionnement.
-- Tenter d'accéder sans autorisation aux systèmes du service.
-- Utiliser ses fonctionnalités à des fins frauduleuses.
+- Harceler, menacer ou porter atteinte à d'autres personnes.
+- Diffuser des contenus illégaux.
+- Perturber volontairement le fonctionnement du service.
+- Tenter d'accéder sans autorisation aux systèmes ou aux données du service.
+- Exploiter les fonctionnalités à des fins frauduleuses ou malveillantes.
+- Contourner volontairement les restrictions mises en place.
 
-## 8. Suspension et restrictions
+## 8. Suspension et restrictions d'accès
 
-En cas d'utilisation abusive ou de non-respect des présentes conditions, l'accès à certaines fonctionnalités peut être limité ou le bot peut être retiré du serveur concerné.
+En cas de non-respect des présentes conditions ou d'utilisation abusive du service, le développeur peut prendre des mesures adaptées, notamment :
 
-Toute mesure doit être prise en fonction de la situation et dans le respect des règles applicables.
+- Limiter l'accès à certaines fonctionnalités.
+- Suspendre temporairement l'utilisation du bot.
+- Retirer le bot d'un serveur concerné.
+- Bloquer l'accès au service dans les situations qui le justifient.
+
+Les mesures prises doivent être proportionnées à la situation et respecter la réglementation applicable.
 
 ## 9. Propriété intellectuelle
 
-Le nom Horizon Bot, son identité visuelle, ses éléments graphiques et ses développements originaux sont associés à leur créateur.
+Le nom Horizon Bot, son identité visuelle, ses éléments graphiques, sa documentation et ses développements originaux sont associés à leur créateur ou à leurs titulaires respectifs.
 
-Toute reproduction ou utilisation non autorisée de ces éléments peut être interdite par la réglementation applicable.
+Toute reproduction, modification, diffusion ou utilisation non autorisée de ces éléments peut être interdite, sous réserve des droits et autorisations applicables.
 
 ## 10. Services tiers
 
-Horizon Bot dépend notamment de la plateforme Discord.
+Horizon Bot fonctionne au sein de la plateforme Discord et peut dépendre de services techniques tiers.
 
-L'utilisation de Discord reste soumise aux propres conditions et politiques de confidentialité de cette plateforme.
+L'utilisation de ces plateformes reste soumise à leurs propres conditions d'utilisation et politiques de confidentialité.
 
-Le développeur de Horizon Bot n'est pas responsable des interruptions ou modifications indépendantes de sa volonté concernant les services tiers.
+Le développeur ne peut être tenu responsable des interruptions, modifications ou dysfonctionnements indépendants de sa volonté affectant ces services tiers.
 
-## 11. Modification des CGU
+## 11. Modification des Conditions Générales d'Utilisation
 
-Les présentes Conditions Générales d'Utilisation peuvent être modifiées à tout moment afin de prendre en compte les évolutions du service ou de la réglementation.
+Les présentes Conditions Générales d'Utilisation peuvent être modifiées afin de tenir compte des évolutions du service, de ses fonctionnalités ou de la réglementation applicable.
 
-La date de dernière mise à jour est indiquée en haut du document.
+La date de dernière mise à jour figure en haut du document.
+
+Il appartient aux utilisateurs de consulter régulièrement la version publiée dans le dépôt officiel.
 
 ## 12. Contact et assistance
 
-Pour toute question, demande d'assistance ou signalement concernant Horizon Bot :
+Pour toute question, demande d'assistance ou signalement concernant Horizon Bot, les utilisateurs peuvent contacter le service par l'intermédiaire du support officiel.
 
 **Développeur :** Mr.Jean  
+**Pseudo Discord :** `phantomx05655`  
 **Service :** Horizon Bot  
 **Serveur de support :** https://discord.gg/EGqQANN9De
 
 ---
 
-*© 2026 Horizon Bot — Tous droits réservés.*
+© 2026 Horizon Bot — Tous droits réservés.
