@@ -1,6 +1,6 @@
 # Politique de confidentialité — Horizon Bot
 
-**Dernière mise à jour : 17 novembre 2026**
+**Dernière mise à jour : 03 décembre 2026**
 
 ## 1. Présentation
 
