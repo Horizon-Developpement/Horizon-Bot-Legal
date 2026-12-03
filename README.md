@@ -1,25 +1,41 @@
 # Horizon-Bot-Legal
 
-Dépôt officiel regroupant la documentation juridique et les documents réglementaires de Horizon Bot.
+Dépôt officiel regroupant les documents juridiques et réglementaires de **Horizon Bot**.
 
-Ce dépôt est destiné à centraliser les textes officiels encadrant l'utilisation du service.
+Ce dépôt permet aux utilisateurs de consulter les conditions d'utilisation du bot ainsi que les règles relatives au traitement et à la conservation des données.
 
-## Documents juridiques
+## Documents officiels
 
-- [Conditions Générales d'Utilisation](./CGU.md)
+- [Conditions Générales d'Utilisation (CGU)](./CGU.md)
 - [Politique de confidentialité](./Politique_de_Confidentialite.md)
 
-## Informations
+## Informations sur le service
 
-**Service :** Horizon Bot  
-**Développeur :** Mr.Jean  
-**Support :** https://discord.gg/EGqQANN9De
+| Information | Détail |
+|---|---|
+| Service | Horizon Bot |
+| Développeur | Mr.Jean |
+| Pseudo Discord | `phantomx05655` |
+| Plateforme | Discord |
+| Support | [Serveur de support](https://discord.gg/EGqQANN9De) |
 
-## Modifications et mises à jour
+## Conservation des données
 
-Les documents peuvent être modifiés afin de tenir compte des évolutions du service et de la réglementation applicable.
+Les données classiques concernées sont conservées pendant une durée maximale de 48 heures.
 
-La date de dernière mise à jour figure dans chaque document.
+Certaines preuves liées à la sécurité, aux signalements et aux procédures de blacklist peuvent être conservées sans durée prédéfinie, tant que leur conservation reste nécessaire et justifiée.
+
+Pour plus de détails, consultez la [Politique de confidentialité](./Politique_de_Confidentialite.md).
+
+## Mise à jour des documents
+
+Les documents de ce dépôt peuvent être modifiés afin de refléter les évolutions de Horizon Bot, de ses fonctionnalités ou de ses pratiques de traitement des données.
+
+La date de dernière mise à jour est indiquée dans chaque document.
+
+## Contact
+
+Pour toute question concernant les documents juridiques ou le fonctionnement de Horizon Bot, vous pouvez rejoindre le [serveur de support Discord](https://discord.gg/EGqQANN9De).
 
 ---
 
