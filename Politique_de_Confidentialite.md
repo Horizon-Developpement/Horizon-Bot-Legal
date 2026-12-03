@@ -2,82 +2,107 @@
 
 **Dernière mise à jour : 03 décembre 2026**
 
-## 1. Présentation
+## 1. Objet et présentation
 
-La présente politique de confidentialité explique comment Horizon Bot collecte, utilise et protège les informations accessibles lors de son utilisation sur Discord.
+La présente politique de confidentialité informe les utilisateurs sur la manière dont Horizon Bot traite les informations accessibles dans le cadre de son utilisation sur Discord.
 
-Horizon Bot est un bot Discord développé par **Mr.Jean**.
+**Horizon Bot** est un bot Discord développé et géré par **Mr.Jean**.
 
-## 2. Données susceptibles d'être collectées
+## 2. Données susceptibles d'être traitées
 
-Dans le cadre de son fonctionnement, Horizon Bot peut être amené à traiter certaines informations :
+Selon les fonctionnalités utilisées, Horizon Bot peut traiter certaines informations :
 
 - Identifiants Discord des utilisateurs.
 - Identifiants des serveurs Discord.
 - Identifiants des salons et des rôles.
-- Informations nécessaires au fonctionnement des commandes.
+- Informations liées aux commandes et interactions.
 - Paramètres de configuration des serveurs.
-- Informations contenues dans les interactions avec le bot.
-
-Les données effectivement traitées dépendent des fonctionnalités activées.
+- Informations nécessaires aux fonctionnalités de modération et de sécurité.
+- Informations techniques nécessaires au diagnostic des erreurs.
 
 ## 3. Utilisation des données
 
-Les informations accessibles au bot peuvent être utilisées uniquement pour :
+Les informations peuvent être utilisées uniquement pour :
 
-- Assurer le fonctionnement des commandes.
-- Fournir les fonctionnalités demandées.
-- Gérer les paramètres des serveurs.
-- Assurer la modération lorsque cette fonctionnalité est activée.
-- Diagnostiquer les erreurs techniques.
-- Améliorer la stabilité et la sécurité du service.
+- Exécuter les commandes et interactions.
+- Fournir les fonctionnalités du bot.
+- Gérer les configurations des serveurs.
+- Assurer la modération et la sécurité.
+- Détecter et corriger les erreurs techniques.
+- Préserver la stabilité du service.
 
-## 4. Conservation des données
+## 4. Conservation et suppression des données
 
-Les données ne doivent être conservées que pendant la durée nécessaire à leur utilisation.
+**Horizon Bot conserve les données pendant une durée maximale de 2 jours (48 heures).**
 
-Les modalités de conservation et de suppression dépendent des systèmes techniques utilisés par Horizon Bot.
+À l'issue de cette période, les données concernées sont supprimées automatiquement ou rendues inutilisables, selon les systèmes techniques utilisés.
 
-## 5. Partage des données
+**Exception : conservation des preuves**
 
-Horizon Bot ne doit pas vendre les données personnelles des utilisateurs.
+Certaines informations peuvent être conservées au-delà de cette durée lorsqu'elles constituent des preuves nécessaires :
 
-Les données ne peuvent être communiquées à des tiers que lorsque cela est nécessaire au fonctionnement du service, autorisé par l'utilisateur ou imposé par une obligation légale.
+- À un signalement.
+- À une enquête de modération.
+- À l'analyse d'un incident de sécurité.
+- À la protection des utilisateurs ou du service.
+- Au respect d'une obligation légale.
 
-## 6. Sécurité
+Ces éléments sont conservés uniquement pendant la durée nécessaire au traitement de la situation concernée et leur accès doit être limité aux personnes autorisées.
 
-Des mesures techniques et organisationnelles adaptées doivent être mises en place afin de protéger les informations contre les accès non autorisés, la perte ou la divulgation.
+## 5. Partage et communication des données
+
+Horizon Bot ne vend pas les données personnelles des utilisateurs.
+
+Certaines informations peuvent être communiquées à des prestataires techniques lorsque cela est nécessaire au fonctionnement du service.
+
+Une communication peut également intervenir lorsqu'une obligation légale l'impose ou lorsque cela est nécessaire à la protection des utilisateurs et du service.
+
+## 6. Sécurité des informations
+
+Horizon Bot met en œuvre des mesures techniques et organisationnelles adaptées afin de limiter les risques :
+
+- D'accès non autorisé.
+- De divulgation accidentelle.
+- De modification non autorisée.
+- De perte ou d'altération des informations.
 
 Aucun système informatique ne peut toutefois garantir une sécurité absolue.
 
 ## 7. Droits des utilisateurs
 
-Conformément à la réglementation applicable, notamment au RGPD lorsque celui-ci s'applique, les personnes concernées peuvent disposer de droits concernant leurs données personnelles :
+Lorsque la réglementation applicable le prévoit, les personnes concernées peuvent notamment disposer des droits suivants :
 
-- Droit d'accès.
-- Droit de rectification.
-- Droit à l'effacement.
-- Droit à la limitation du traitement.
-- Droit d'opposition.
-- Droit à la portabilité, lorsque celui-ci s'applique.
+- **Droit d'accès :** obtenir des informations sur les données traitées.
+- **Droit de rectification :** corriger des données inexactes.
+- **Droit à l'effacement :** demander la suppression de certaines données.
+- **Droit à la limitation :** demander la restriction de certains traitements.
+- **Droit d'opposition :** s'opposer à certains traitements.
+- **Droit à la portabilité :** récupérer certaines données dans les conditions prévues par la réglementation.
 
-Pour toute demande relative aux données personnelles, les utilisateurs peuvent contacter le responsable du bot.
+Pour exercer ces droits, les utilisateurs peuvent contacter le responsable du bot via le support indiqué dans la section 10.
 
-## 8. Services tiers
+## 8. Services et plateformes tiers
 
 Horizon Bot fonctionne sur la plateforme Discord.
 
-L'utilisation de Discord reste également soumise aux conditions d'utilisation et à la politique de confidentialité de Discord.
+Son utilisation est également soumise aux conditions d'utilisation et à la politique de confidentialité de Discord.
 
-## 9. Modifications
+Horizon Bot ne contrôle pas les traitements réalisés indépendamment par Discord.
 
-La présente politique peut être modifiée afin de tenir compte des évolutions du bot, de ses fonctionnalités ou de la réglementation applicable.
+## 9. Modifications de la politique
 
-La date de dernière mise à jour figure en haut de ce document.
+Cette politique peut être mise à jour afin de prendre en compte :
+
+- L'ajout ou la modification de fonctionnalités.
+- Les évolutions techniques du bot.
+- Les changements concernant les traitements de données.
+- Les évolutions de la réglementation applicable.
+
+La date de dernière mise à jour figure en haut du document.
 
 ## 10. Contact
 
-Pour toute question concernant cette politique de confidentialité ou le traitement des données :
+Pour toute question concernant cette politique ou pour effectuer une demande relative aux données personnelles :
 
 **Responsable du bot :** Mr.Jean  
 **Service :** Horizon Bot  
