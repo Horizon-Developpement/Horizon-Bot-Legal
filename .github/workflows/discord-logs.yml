@@ -1,0 +1,89 @@
+
+name: Discord Logs
+
+on:
+  push:
+  pull_request:
+  pull_request_review:
+  release:
+  issues:
+  issue_comment:
+  create:
+  delete:
+
+jobs:
+  discord:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Send Discord notification
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_JSON: ${{ toJSON(github.event) }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          node <<'NODE'
+          const event = JSON.parse(process.env.EVENT_JSON);
+          const type = process.env.EVENT_NAME;
+
+          const titles = {
+            push: "📦 Nouveau commit",
+            pull_request: "🔀 Pull Request",
+            pull_request_review: "📝 Avis sur une Pull Request",
+            release: "🚀 Nouvelle release",
+            issues: "📌 Issue",
+            issue_comment: "💬 Commentaire sur une issue",
+            create: "🌿 Création d'une branche ou d'un tag",
+            delete: "🗑️ Suppression d'une branche ou d'un tag"
+          };
+
+          const target =
+            event.pull_request ||
+            event.issue ||
+            event.release ||
+            event.repository;
+
+          const url =
+            event.head_commit?.url ||
+            target?.html_url ||
+            event.repository?.html_url;
+
+          const description = [
+            `Événement : ${type}`,
+            `Auteur : ${process.env.ACTOR}`,
+            event.ref ? `Référence : ${event.ref}` : "",
+            event.action ? `Action : ${event.action}` : "",
+            event.head_commit?.message
+              ? `Commit : ${event.head_commit.message}`
+              : ""
+          ].filter(Boolean).join("\n");
+
+          const payload = {
+            username: "GitHub",
+            embeds: [{
+              title: titles[type] || "Événement GitHub",
+              description,
+              url,
+              color: 5793266,
+              footer: {
+                text: "Horizon-Bot-Legal • GitHub Logs"
+              },
+              timestamp: new Date().toISOString()
+            }]
+          };
+
+          fetch(process.env.DISCORD_WEBHOOK_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          }).then(async response => {
+            if (!response.ok) {
+              throw new Error(`Discord HTTP ${response.status}`);
+            }
+            console.log("Notification envoyée !");
+          }).catch(error => {
+            console.error(error);
+            process.exit(1);
+          });
+          NODE
