@@ -1,7 +1,7 @@
 # Politique de sécurité — Horizon Bot
 
 **Dernière mise à jour : 04 décembre 2026**  
-**Version : 1.0**
+**Version : 1.1**
 
 ## 1. Objet
 
