@@ -17,7 +17,7 @@ Ce dépôt permet aux utilisateurs de consulter les conditions d'utilisation du 
 | Développeur | Mr.Jean |
 | Pseudo Discord | `phantomx05655` |
 | Plateforme | Discord |
-| Support | [Serveur de support](https://discord.gg/EGqQANN9De) |
+| Support | [Serveur de support](https://discord.gg/jpczHRwvrX) |
 
 ## Conservation des données
 
@@ -29,13 +29,15 @@ Pour plus de détails, consultez la [Politique de confidentialité](./Politique_
 
 ## Mise à jour des documents
 
+**Dernière mise à jour : 04 décembre 2026**
+
 Les documents de ce dépôt peuvent être modifiés afin de refléter les évolutions de Horizon Bot, de ses fonctionnalités ou de ses pratiques de traitement des données.
 
 La date de dernière mise à jour est indiquée dans chaque document.
 
 ## Contact
 
-Pour toute question concernant les documents juridiques ou le fonctionnement de Horizon Bot, vous pouvez rejoindre le [serveur de support Discord](https://discord.gg/EGqQANN9De).
+Pour toute question concernant les documents juridiques ou le fonctionnement de Horizon Bot, vous pouvez rejoindre le [serveur de support Discord](https://discord.gg/jpczHRwvrX).
 
 ---
 
