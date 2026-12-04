@@ -1,6 +1,6 @@
 # Politique de confidentialité — Horizon Bot
 
-**Dernière mise à jour : 03 décembre 2026**
+**Dernière mise à jour : 04 décembre 2026**
 
 ## 1. Objet et présentation
 
@@ -11,7 +11,7 @@ La présente politique de confidentialité informe les utilisateurs sur la mani�
 **Développeur :** Mr.Jean  
 **Pseudo Discord :** `phantomx05655`  
 **Plateforme :** Discord  
-**Serveur de support :** https://discord.gg/EGqQANN9De
+**Serveur de support :** https://discord.gg/jpczHRwvrX
 
 ## 2. Données susceptibles d'être traitées
 
@@ -146,7 +146,7 @@ Pour toute question concernant cette politique, le traitement des données perso
 **Responsable du bot :** Mr.Jean  
 **Pseudo Discord :** `phantomx05655`  
 **Service :** Horizon Bot  
-**Serveur de support :** https://discord.gg/EGqQANN9De
+**Serveur de support :** https://discord.gg/jpczHRwvrX
 
 ---
 
