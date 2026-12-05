@@ -27,6 +27,7 @@ jobs:
       - name: Send Discord notification
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_RED_EMOJI: ${{ secrets.DISCORD_RED_EMOJI }}
           EVENT_NAME: ${{ github.event_name }}
           EVENT_JSON: ${{ toJSON(github.event) }}
           ACTOR: ${{ github.actor }}
@@ -36,6 +37,7 @@ jobs:
           const type = process.env.EVENT_NAME;
           const repo = event.repository;
           const actor = event.sender || {};
+          const redEmoji = process.env.DISCORD_RED_EMOJI || "🔴";
 
           const username = actor.login || process.env.ACTOR;
           const avatar = actor.avatar_url;
@@ -85,6 +87,7 @@ jobs:
               color = 5763719;
             } else if (action === "closed") {
               color = 15548997;
+              description = `${redEmoji} ${description}`;
             }
           }
 
@@ -123,7 +126,7 @@ jobs:
           }
 
           if (type === "delete") {
-            title = `[${repo.full_name}] Suppression : ${branch}`;
+            title = `${redEmoji} [${repo.full_name}] Suppression : ${branch}`;
             description = `Type : ${event.ref_type}`;
             color = 15548997;
           }
