@@ -224,3 +224,11 @@ La version la plus récente publiée dans le dépôt officiel constitue la versi
 **Horizon Bot**  
 **Développeur et propriétaire : Mr.Jean (`phantomx05655`)**  
 **Dernière mise à jour : 04/12/2026**
+
+---
+
+## Contact officiel
+
+Pour toute question concernant Horizon Bot, vous pouvez contacter l'équipe à l'adresse suivante :
+
+**E-mail :** horizonbotstudio@gmail.com
