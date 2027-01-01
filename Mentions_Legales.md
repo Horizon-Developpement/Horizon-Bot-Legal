@@ -87,3 +87,11 @@ Les documents suivants complètent les présentes mentions légales :
 **Horizon Bot**  
 **Développeur public : Mr.Jean (`phantomx05655`)**  
 **Dernière mise à jour : 04/12/2026**
+
+---
+
+## Contact officiel
+
+Pour toute question concernant Horizon Bot, vous pouvez contacter l'équipe à l'adresse suivante :
+
+**E-mail :** horizonbotstudio@gmail.com
