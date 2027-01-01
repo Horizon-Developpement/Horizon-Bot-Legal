@@ -80,7 +80,9 @@ L'utilisateur est invité à consulter ce document avant d'utiliser les fonction
 
 Le site peut utiliser des cookies ou des mécanismes de stockage local nécessaires à son fonctionnement et à la mémorisation de certains choix de navigation.
 
-Les préférences relatives aux cookies peuvent être gérées depuis l'interface prévue à cet effet lorsqu'elle est disponible.
+Les cookies et informations de préférence concernés sont conservés pendant une durée maximale de **neuf (9) mois**. À l'issue de cette période, ils sont supprimés ou le choix de l'utilisateur lui est de nouveau demandé, selon leur fonction.
+
+Les préférences relatives aux cookies peuvent également être gérées depuis l'interface prévue à cet effet lorsqu'elle est disponible.
 
 Les informations complémentaires figurent dans la Politique de confidentialité.
 
