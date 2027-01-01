@@ -365,3 +365,11 @@ https://discord.gg/jpczHRwvrX
 ---
 
 **Fin du règlement d'utilisation des commandes de Horizon Bot.**
+
+---
+
+## Contact officiel
+
+Pour toute question concernant Horizon Bot, vous pouvez contacter l'équipe à l'adresse suivante :
+
+**E-mail :** horizonbotstudio@gmail.com
