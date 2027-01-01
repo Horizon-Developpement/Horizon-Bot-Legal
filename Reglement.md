@@ -247,3 +247,11 @@ https://discord.gg/jpczHRwvrX
 Développé et géré par **Mr.Jean**.
 
 Horizon Bot, votre serveur voit plus loin !
+
+---
+
+## Contact officiel
+
+Pour toute question concernant Horizon Bot, vous pouvez contacter l'équipe à l'adresse suivante :
+
+**E-mail :** horizonbotstudio@gmail.com
