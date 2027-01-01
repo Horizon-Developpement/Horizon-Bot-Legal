@@ -151,3 +151,11 @@ Pour toute question concernant cette politique, le traitement des données perso
 ---
 
 © 2026 Horizon Bot — Tous droits réservés.
+
+---
+
+## Contact officiel
+
+Pour toute question concernant Horizon Bot, vous pouvez contacter l'équipe à l'adresse suivante :
+
+**E-mail :** horizonbotstudio@gmail.com
