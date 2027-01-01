@@ -42,3 +42,11 @@ Pour toute question concernant les documents juridiques ou le fonctionnement de 
 ---
 
 © 2026 Horizon Bot — Tous droits réservés.
+
+---
+
+## Contact officiel
+
+Pour toute question concernant Horizon Bot, vous pouvez contacter l'équipe à l'adresse suivante :
+
+**E-mail :** horizonbotstudio@gmail.com
