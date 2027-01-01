@@ -10,14 +10,16 @@ Elles s'appliquent à toute personne consultant ou utilisant le site.
 
 Ces conditions concernent exclusivement le site web Horizon Bot. L'utilisation du bot Discord reste encadrée par ses propres Conditions Générales d'Utilisation.
 
-## Article 2 — Éditeur du site
+## Article 2 — Éditeur et hébergement du site
 
-Le site est édité par :
+Le site est édité dans le cadre du projet **Horizon Bot**.
 
 - **Nom du projet :** Horizon Bot
-- **Responsable de publication :** [À compléter]
-- **Adresse de contact :** [À compléter]
+- **Responsable du projet :** Mr Jeans
+- **Responsable de publication :** Mr Jeans
+- **Hébergeur et plateforme de déploiement :** Cloudflare, Inc.
 - **Adresse du site :** https://horizon-bot.horizonbotstudio-063.workers.dev
+- **Adresse de contact :** [À compléter]
 
 Les informations légales complémentaires sont disponibles dans les Mentions légales du projet.
 
