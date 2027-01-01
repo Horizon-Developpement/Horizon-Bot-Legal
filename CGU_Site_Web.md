@@ -19,7 +19,7 @@ Le site est édité dans le cadre du projet **Horizon Bot**.
 - **Responsable de publication :** Mr Jeans
 - **Hébergeur et plateforme de déploiement :** Cloudflare, Inc.
 - **Adresse du site :** https://horizon-bot.horizonbotstudio-063.workers.dev
-- **Adresse de contact :** [À compléter]
+- **Adresse de contact :** horizonbotstudio@gmail.com
 
 Les informations légales complémentaires sont disponibles dans les Mentions légales du projet.
 
