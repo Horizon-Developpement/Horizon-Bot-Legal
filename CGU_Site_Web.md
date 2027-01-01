@@ -118,7 +118,7 @@ En cas de difficulté, les parties sont invitées à rechercher une solution ami
 
 Pour toute question concernant les présentes conditions ou le fonctionnement du site, l'utilisateur peut contacter l'équipe Horizon Bot :
 
-**Contact :** [Adresse e-mail ou serveur Discord de support à confirmer]
+**Contact :** horizonbotstudio@gmail.com
 
 ---
 
